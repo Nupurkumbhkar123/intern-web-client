@@ -1,0 +1,38 @@
+.hero {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  padding-top: 50px;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+.ai-badge {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  padding: 5px 15px;
+  margin-bottom: 20px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.ai-icon {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.hero-desc {
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+}
+
+.discover-btn {
+  border-radius: 30px;
+  padding: 15px 30px;
+  font-size: 1rem;
+  background-color: var(--accent-blue);
+  box-shadow: 0 4px 20px rgba(30, 109, 245, 0.4);
+}

@@ -1,0 +1,64 @@
+.app-container {
+  position: relative;
+  width: 100%;
+}
+
+.content-layer {
+  position: relative;
+  z-index: 10; /* Above the canvas */
+}
+
+/* We need some scroll space to see the animation */
+.scroll-space {
+  height: 50vh;
+}
+
+.curved-section {
+  position: relative;
+  width: 100%;
+}
+
+.top-curve {
+  background-color: #f8f9fc;
+  color: var(--bg-color); /* Dark text on light background */
+  border-radius: 40px 40px 0 0;
+  margin-top: 100px;
+  padding-top: 80px;
+}
+
+.top-curve p {
+  color: #4a5568;
+}
+
+.dark-bg-section {
+  background-color: var(--bg-color-alt);
+  color: white;
+  border-radius: 40px 40px 0 0;
+  margin-top: -40px; /* Overlap the previous curve */
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.dark-bg-section p {
+  color: var(--text-secondary);
+}
+
+.bottom-curve {
+  background-color: #f8f9fc;
+  color: var(--bg-color);
+  border-radius: 40px 40px 0 0;
+  margin-top: -40px;
+  padding-top: 80px;
+}
+
+.bottom-curve p {
+  color: #4a5568;
+}
+
+.dark-footer-section {
+  background-color: #030810;
+  color: white;
+  border-radius: 40px 40px 0 0;
+  margin-top: -40px;
+  padding-top: 80px;
+}

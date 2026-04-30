@@ -1,0 +1,41 @@
+.global-reach {
+  /* padding handled by dark-bg-section */
+}
+
+.global-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.global-item {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.check-icon {
+  width: 24px;
+  height: 24px;
+  background-color: white;
+  color: var(--bg-color-alt);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+  margin-top: 5px;
+}
+
+.global-content h3 {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.global-content p {
+  font-size: 0.85rem;
+  line-height: 1.6;
+}

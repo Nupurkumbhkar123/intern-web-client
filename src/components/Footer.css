@@ -1,0 +1,23 @@
+.footer {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  border-top: 1px solid var(--card-border);
+  margin-top: 40px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.footer-links {
+  display: flex;
+  gap: 30px;
+}
+
+.footer-links a:hover {
+  color: white;
+}

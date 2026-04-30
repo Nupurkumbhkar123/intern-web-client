@@ -1,0 +1,26 @@
+.canvas-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0; /* Keep it in the background */
+  pointer-events: none; /* Let clicks pass through to content */
+}
+
+#hero-lightpass {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay-gradient {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Gradient to blend the dark edge of the frames with the background color */
+  background: radial-gradient(circle at center, transparent 40%, var(--bg-color) 90%);
+  z-index: 1;
+}
